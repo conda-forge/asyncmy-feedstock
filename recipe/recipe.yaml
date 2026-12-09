@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: asyncmy
-  version: "0.2.18"
+  version: "0.3.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/asyncmy-${{ version }}.tar.gz
-  sha256: a5b28e1583814e6141ea59454baff43d1ca60df7c3be7a4c1c9bd77788d34689
+  sha256: 4c90459b6d27ed4c3324d3f2aa6ace3c376d89294ea80952ba2f59e5369411a4
 
 build:
-  number: 1
+  number: 0
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
 requirements:
